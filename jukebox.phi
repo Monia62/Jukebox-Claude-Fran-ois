@@ -673,7 +673,7 @@ PhListGroupAccess="_EAnim.FensVolantes.FenWithSpecificComponent.PhListGroupAcces
 </table>
 </couchtab>
 </tabobj>
-<face_common><css>"""""""""""         /*refresh*/WvBubblePlayer.refreshUser=25;/*refresh*/"""""
+<face_common><css>"""""""""""                   /*refresh*/WvBubblePlayer.refreshUser=25;/*refresh*/"""""
 </css>
 </face_common> </anim>
 
@@ -1018,7 +1018,7 @@ Fixe Non_saisie <var_name>"varNameDefault"</var_name></txtaff>
 <id>85 11 "jukebox_html5" 1
 <AttrsEditor>
 "ScriptReplace(sona,?InputText(&quot;Titre 1&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sonb,?InputText(&quot;lTire 2&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sonc,?InputText(&quot;Titre 3&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sond,?InputText(&quot;Titre 4&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sone,?InputText(&quot;Titre 5&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sonf,?InputText(&quot;Titre 6&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(song,?InputText(&quot;Titre 7&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sonh,?InputText(&quot;Titre 8&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(soni,?InputText(&quot;Titre 9&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));ScriptReplace(sonj,?InputText(&quot;Titre 10&quot;,&quot;&quot;http://..........&quot;&quot;,&quot;q&quot;));"
-<Params> 10 "\"https://monia62.github.io/Jukebox-Claude-Francois/Jy-pense.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Je-viens.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Jattendrai.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Il fait beau.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Comme-Dhabitude.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Chanson.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/La-musique.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/C'est-comme-ca.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Alexandrie-Alexandra.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Francois/Laisse-une-Chance.mp3\"" </Params>
+<Params> 10 "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Jy-pense.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Je-viens.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Jattendrai.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Il fait beau.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Comme-Dhabitude.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Chanson.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/La-musique.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/C'est-comme-ca.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Alexandrie-Alexandra.mp3\"" "\"https://monia62.github.io/Jukebox-Claude-Fran-ois/Laisse-une-Chance.mp3\"" </Params>
 </AttrsEditor>
 </id>
 <attrs>100 5 20 1  33555456 <SpriteFile> "$prog$doc/biblio/multimedia/" "jukebox_html5.phi" </SpriteFile> </attrs>
@@ -1139,8 +1139,8 @@ _xMouse 1 202
 
 3 <Ph_Piece><id>-1 15 "w_gr_boutons" 0
 <options>
-_yMouse 1 2
-_xMouse 1 -20
+_yMouse 1 -221
+_xMouse 1 -25
 </options>
 </id>
 <attrs>1 1 1 4 0 -1 0 0 0 0 1048576 "" "" X X 0 0 0 0 0 </attrs>
@@ -9432,6 +9432,10 @@ _xMouse 1 -20
 </Ph_Piece>
 
 11 <Ph_Piece><id>-1 15 "w_action_imm" 0
+<options>
+_yMouse 1 25
+_xMouse 1 33
+</options>
 <AttrsEditor>
 "ScriptReplace(sona);ScriptReplace(sonb);ScriptReplace(sonc);ScriptReplace(sond);ScriptReplace(sone);ScriptReplace(sonf);ScriptReplace(song);ScriptReplace(sonh);ScriptReplace(soni);ScriptReplace(sonj);"
 <Params> 0 </Params>
@@ -9462,7 +9466,7 @@ _xMouse 1 -20
 <piste><attrs> 0 4</attrs>
 <table>
 0 <actScript>20 0 <ActionInfos> 804000 </ActionInfos>   1
-"_this.tab=[<br>/*sona*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Jy-pense.mp3&quot; /*sona*/,<br>/*sonb*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Je-viens.mp3&quot; /*sonb*/,<br>/*sonc*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Jattendrai.mp3&quot; /*sonc*/,<br>/*sond*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Il fait beau.mp3&quot; /*sond*/,<br>/*sone*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Comme-Dhabitude.mp3&quot; /*sone*/,<br>/*sonf*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Chanson.mp3&quot; /*sonf*/,<br>/*song*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/La-musique.mp3&quot; /*song*/,<br>/*sonh*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/C&apos;est-comme-ca.mp3&quot; /*sonh*/,<br>/*soni*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Alexandrie-Alexandra.mp3&quot; /*soni*/,<br>/*sonj*/ &quot;https://monia62.github.io/Jukebox-Claude-Francois/Laisse-une-Chance.mp3&quot; /*sonj*/<br>];<br><br>_this.tab1=[p0,p1,p2,p3,p4,p5,p6,p7,p8,p9];<br><br><br><br><br>for ( i = 0; i &lt;10; i++ ) {<br>     adresse(_this.tab[i],_this.tab1[i]);<br>}"
+"_this.tab=[<br>/*sona*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Jy-pense.mp3&quot; /*sona*/,<br>/*sonb*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Je-viens.mp3&quot; /*sonb*/,<br>/*sonc*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Jattendrai.mp3&quot; /*sonc*/,<br>/*sond*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Il fait beau.mp3&quot; /*sond*/,<br>/*sone*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Comme-Dhabitude.mp3&quot; /*sone*/,<br>/*sonf*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Chanson.mp3&quot; /*sonf*/,<br>/*song*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/La-musique.mp3&quot; /*song*/,<br>/*sonh*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/C&apos;est-comme-ca.mp3&quot; /*sonh*/,<br>/*soni*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Alexandrie-Alexandra.mp3&quot; /*soni*/,<br>/*sonj*/ &quot;https://monia62.github.io/Jukebox-Claude-Fran-ois/Laisse-une-Chance.mp3&quot; /*sonj*/<br>];<br><br>_this.tab1=[p0,p1,p2,p3,p4,p5,p6,p7,p8,p9];<br><br><br><br><br>for ( i = 0; i &lt;10; i++ ) {<br>     adresse(_this.tab[i],_this.tab1[i]);<br>}"
 </actScript>
 </table>
 </piste>

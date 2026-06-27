@@ -1,0 +1,956 @@
+<!doctype html>
+<!--Pour le modele html5, inscrire 'fontsclass' (remplacez les ' par des $) juste au dessus de </script> -->
+
+<html>
+  <head>
+	<title>HTML timebar</title>
+    <meta charset="utf-8">
+	
+    <style>html, body {width: 100%; height: 100%}
+	*{
+		-webkit-touch-callout: none;
+		-webkit-user-select: none;
+		-khtml-user-select: none;
+		-moz-user-select: none;
+		-ms-user-select: none;
+		user-select: none;
+	}
+	*{padding:0;margin:0}
+	svg.e_a{display:block}	
+	</style>
+	<!--[edidget_player]-->
+	<script type="text/javascript" src="wv_.js"	></script>
+	<!--[/edidget_player]-->
+	<!--[edidget_classes]-->
+	
+	<!--[/edidget_classes]-->
+	<!--[edidget_custom#jukebox]-->
+	<!--[/edidget_custom#jukebox]-->
+<link rel="stylesheet"  type="text/css" href="wv_jukebox.css">
+
+  </head>
+  <body style="margin: 0; overflow: visible; /*[body_bg]*//*[/body_bg]*/">
+	<center>
+	<!--[edidget#jukebox]-->
+	<div style="width:520px; height:875px;  position:relative ;">
+	<div class="wvcach"  style="width:520px; height:875px;  font-size:20px;"><script>WvTree.onload()</script><p>En chargement</p><p>Si ce cadre reste affiché trop longtemps (5s),<br>Veuillez activer <a href="https://www.pratique.fr/activer-javascript.html">javascript</a></p></div>
+	<div  id='jukebox' style="left:0.0px; top:0.0px; width:520.0px; height:875.0px;  z-index:0; visibility:visible;  position : absolute;  overflow : hidden;   " >
+		<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+			this.wvBuildRoot(1,40); WvBubblePlayer.refreshUser=25;
+		}; div_.wvDivOpen(); /*open*/</script>
+		<div id='w_jukebox_html' style="left:-3.0px; top:5.0px;  z-index:0; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildGroup(1);
+			}; div_.wvDivOpen(); /*open*/</script>
+			<div id='fond1' style="left:0.0px; top:1.0px; width:520.0px; height:878.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+				<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+					this.wvBuildFace();
+				}; div_.wvDivOpen(); /*open*/</script>
+
+				<IMG id='fond1' SRC='fond1.png' >
+			</div>
+			<div id='album' style="left:125.0px; top:116.0px; width:272.0px; height:120.0px;  z-index:0; visibility:visible;  position : absolute;  overflow : visible;   " >
+				<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+					this.wvBuildFace();
+				}; div_.wvDivOpen(); /*open*/</script>
+
+				<IMG id='album' SRC='cloclo.jpg' >
+			</div>
+			<div id='w_gr_boutons' style="left:261.0px; top:327.0px;  z-index:2; visibility:visible;  position : absolute;  overflow : visible;   " >
+				<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+					this.wvBuildGroup(1);
+				}; div_.wvDivOpen(); /*open*/</script>
+				<div id='bt_9' style="left:38.0px; top:128.0px;  z-index:9; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p0_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">10</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_8' style="left:0.0px; top:128.0px;  z-index:8; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p1_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFFC8; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">9</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_7' style="left:38.0px; top:96.0px;  z-index:7; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p2_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">8</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_6' style="left:0.0px; top:96.0px;  z-index:6; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p3_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">7</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_5' style="left:38.0px; top:64.0px;  z-index:5; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p4_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">6</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_4' style="left:0.0px; top:64.0px;  z-index:4; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p5_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">5</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_3' style="left:38.0px; top:32.0px;  z-index:3; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p6_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">4</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_2' style="left:0.0px; top:32.0px;  z-index:2; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p7_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">3</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_1' style="left:38.0px; top:0.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p8_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">2</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(198,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='bt_0' style="left:0.0px; top:0.0px;  z-index:0; visibility:visible;  position : absolute;  overflow : visible;   " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildGroup(5);
+					}; div_.wvDivOpen(); /*open*/</script>
+					<div id='button_simple' onclick="this.wvClickAnimated();" style="cursor: pointer;left:-30.0px; top:-49.0px;  z-index:1; visibility:visible;  position : absolute;  overflow : visible;   " >
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+							this.wvBuildTransformer();
+							this.onWvClick=[];
+							this.onWvClick[1]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+							_v_.nom=
+							_gr_.id
+							;
+							_gr_.nbr=
+							_v_.nom.wvGetIndex(-1);
+							;
+
+
+							_gr_._parent.tab1[_gr_.nbr].play();
+							;
+
+							_v_.nbr=0;
+							for ( _v_.i = 0; _v_.i < 10; _v_.i++ ) {
+							if ( _v_.i!=_gr_.nbr ){
+
+							_gr_._parent["bt_"+_v_.i].gotoAndStop( 0 );
+							;
+
+							_gr_._parent.tab1[_v_.i].pause();
+							;
+							}else{
+
+							_gr_.play();
+							;
+							}
+							}
+							};
+							this.onWvClick[2]=function(){
+							var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+
+							_gr_._parent.tab1[_gr_.nbr].pause();
+							;
+
+							_gr_.play();
+							;
+							};
+							this.wvTracks=[];
+							this.wvTracks[0]=[0.0,1.0,1.0,1.0,1.0];
+							this.wvTracks[4]=[1.0,2.0,2.0,2.0,2.0];
+							this.wvAnimInit();
+							this.wvAnimClassName='jukebox_p9_f'; this.wvTrackClass=[-1,-2,-3,-4,-5]; this.flagAnimNull=[false,false,false];
+						}; div_.wvDivOpen(); /*open*/</script>
+						<div id='f__0' style="width:25.0px; height:25.0px;  text-align:center; visibility:visible;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(128,0,0)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 15px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 2px 0px;">1</p>
+						</div>
+						<div id='f__1' style="width:25.0px; height:25.0px;  text-align:center; visibility:hidden;  position : absolute;  overflow : visible;   border-radius:5.0px;box-sizing: border-box; border-width:2.0px; border-top-color:rgb(255,255,255); border-left-color:rgb(255,255,255); border-bottom-color:rgb(0,0,0); border-right-color:rgb(0,0,0); border-style:solid;background:linear-gradient(0deg,rgb(128,0,0),rgb(199,146,146)); font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; color:#FFFF80; font-weight: bold; text-align:center; "
+							onmouseover='WvButton_S.mouseButton(this, ["#000000","#000000"],null)'>
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;/*wvtype:html5face 003*/this.wvBuildFace();WvButton_S.initFlat(this);}; div_.wvDivOpen(); /*open*/</script>
+									<p id='line0' style="margin: 3px 0px;">x</p>
+						</div>
+					</div>
+					<div id='_stop__phi_'  style=" visibility : visible; position : absolute; left:0px; top:0px; width:1px; height:1px; z-index:0; position : absolute;">
+						<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+						/*wvtype:html5face 001*/this.wvBuildFace();
+						this.onWvFrame=[];
+						this.onWvFrame[0]=function(){this._group.stop();};
+						this.wvTracks=[];
+						this.wvTracks[4]=[0,0,null,null,null];
+						this.wvUt=this.onWvFrame[0]; this.wvUt();
+						this.wvAnimInit();
+						}; div_.wvDivOpen(); /*open*/</script>
+					</div>
+				</div>
+				<div id='w_action_imm' style="left:-58.0px; top:-246.0px;  z-index:10; visibility:visible;  position : absolute;  overflow : visible;  width:120px; height:60px;  " >
+					<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+						this.wvBuildFace();
+						this.wvEventFrame=WvTree.wvEventFrame;
+						this.onWvFrame=[];
+						this.onWvFrame[1]=function(){
+						var _gr_=this._group; if(_gr_.wvVars==null) _gr_.wvVars=[]; var _v_=_gr_.wvVars;
+						_gr_.tab=[
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Jy-pense.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Je-viens.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Jattendrai.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Il fait beau.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Comme-Dhabitude.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Chanson.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/La-musique.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/C'est-comme-ca.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Alexandrie-Alexandra.mp3" ,
+						"https://monia62.github.io/Jukebox-Claude-Fran-ois/Laisse-une-Chance.mp3"
+						];
+
+						_gr_.tab1=[_v_.p0,_v_.p1,_v_.p2,_v_.p3,_v_.p4,_v_.p5,_v_.p6,_v_.p7,_v_.p8,_v_.p9];
+
+
+
+
+						for ( _v_.i = 0; _v_.i <10; _v_.i++ ) {
+
+						_gr_.tab1[_v_.i] = new Audio(_gr_.tab[_v_.i]);
+						_gr_.tab1[_v_.i].addEventListener("loadeddata",() => {});
+						;
+						}
+						};
+						new WvAction(this.onWvFrame[1], this, 0);
+					}; div_.wvDivOpen(); /*open*/</script>
+				</div>
+			</div>
+		</div>
+		<div id='sans_nom9643' class='Arial_12_000000b__' style="left:307.0px; top:296.0px; width:81.0px; height:34.0px;  z-index:4;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;"></p>
+			<p id='line1' style=" top: 17px; left: 0px; position : absolute;">il&nbsp;fait&nbsp;beau,&nbsp;</p>
+		</div>
+		<div id='sans_nom2111' class='Arial_12_000000b__' style="left:135.0px; top:281.0px; width:83.0px; height:17.0px;  z-index:1;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">J&apos;y&nbsp;pense&nbsp;...</p>
+		</div>
+		<div id='sans_nom4849' class='Arial_12_000000b__' style="left:313.0px; top:281.0px; width:72.0px; height:17.0px;  z-index:2;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">Je&nbsp;viens...</p>
+		</div>
+		<div id='sans_nom6846' class='Arial_12_000000b__' style="left:136.0px; top:313.0px; width:75.0px; height:17.0px;  z-index:3;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">J&apos;attendrai</p>
+		</div>
+		<div id='sans_nom10331' class='Arial_12_000000b__' style="left:313.0px; top:350.0px; width:79.0px; height:17.0px;  z-index:6;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">Chanson&nbsp;...</p>
+		</div>
+		<div id='sans_nom9873' class='Arial_12_000000b__' style="left:138.0px; top:350.0px; width:69.0px; height:17.0px;  z-index:5;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">Comme&nbsp;...</p>
+		</div>
+		<div id='sans_nom10789' class='Arial_12_000000b__' style="left:130.0px; top:381.0px; width:85.0px; height:17.0px;  z-index:7;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">La&nbsp;musique&nbsp;</p>
+		</div>
+		<div id='sans_nom11019' class='Arial_12_000000b__' style="left:304.0px; top:365.0px; width:107.0px; height:34.0px;  z-index:8;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;"></p>
+			<p id='line1' style=" top: 17px; left: 0px; position : absolute;">C&apos;est&nbsp;comme&nbsp;...</p>
+		</div>
+		<div id='sans_nom11707' class='Arial_12_000000b__' style="left:131.0px; top:414.0px; width:91.0px; height:17.0px;  z-index:9;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">Alexandrie&nbsp;...</p>
+		</div>
+		<div id='sans_nom11937' class='Arial_12_000000b__' style="left:303.0px; top:413.0px; width:93.0px; height:17.0px;  z-index:10;  text-align:left; visibility:visible;  position : absolute;  overflow : visible;   " >
+			<script>/*open*/ var div_= WvTree.getDiv(); div_.wvDivOpen=function(){ if(this.wvIsDivOpened!=null) return; this.wvIsDivOpened=true;
+
+				this.wvBuildFace();
+			}; div_.wvDivOpen(); /*open*/</script>
+			<p id='line0' style=" top: 0px; left: 0px; position : absolute;">Laisse&nbsp;une&nbsp;...</p>
+		</div>
+		<script>/*close*/ var div_= WvTree.getDiv(); div_.wvDivClose=function(){ if(this.wvIsDivClosed!=null) return; this.wvIsDivClosed=true;this.wvBuildTree(true);}; div_.wvDivClose(); /*close*/</script>
+	</div >
+
+	</div>
+	<!--[/edidget#jukebox]-->
+	</center>
+	<div id='infos'></div>
+  </body>
+</html>
